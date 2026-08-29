@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Navocem India — clinker-free cement</title>
+<meta name="description" content="Navocem makes 100% clinker-free cement from industrial waste: up to 80% less CO2 than Portland cement, at price parity, with no kiln.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div data-nvc-root="1" style="--color-bg:#ffffff;--color-surface:#f5f8f6;--color-text:#141c18;--color-accent:#12a150;--color-accent-2:#12a150;--color-divider:rgba(20,28,24,.16);--color-accent-100:#e9f8ef;--color-accent-200:#c8efd8;--color-accent-300:#9ae1b8;--color-accent-400:#64ce95;--color-accent-500:#2fb670;--color-accent-600:#12a150;--color-accent-700:#0c7c3e;--color-accent-800:#08562b;--color-accent-900:#05341a;--color-accent-2-100:#e9f8ef;--color-accent-2-800:#08562b;--color-neutral-100:#f4f6f5;--color-neutral-800:#3d4642;background:#fff;color:#141c18;font-family:var(--font-body);font-size:16px;line-height:1.55;">
+
+  <div style="position:sticky;top:0;z-index:60;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--color-divider);">
+    <div style="max-width:1240px;margin:0 auto;padding:12px 32px;display:flex;align-items:center;gap:32px;flex-wrap:wrap;">
+      <a href="#top" style="display:flex;align-items:baseline;gap:8px;color:inherit;margin-right:auto;">
+        <span style="font-family:var(--font-heading);font-weight:600;font-size:22px;letter-spacing:.12em;text-transform:uppercase;">Navocem</span>
+        <span style="font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--color-accent-700);">Infra Industries</span>
+      </a>
+      <div style="display:flex;align-items:center;gap:26px;font-family:var(--font-heading);font-size:14px;letter-spacing:.1em;text-transform:uppercase;">
+        <a href="#problem" style="color:inherit;">The problem</a>
+        <a href="#how" style="color:inherit;">How it works</a>
+        <a href="#products" style="color:inherit;">Products</a>
+        <a href="#math" style="color:inherit;">The math</a>
+        <a href="#traction" style="color:inherit;">Traction</a>
+      </div>
+      <a href="#contact" class="btn btn-primary blueprint" style="flex:none;">
+        <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        Investor data room
+      </a>
+    </div>
+  </div>
+
+  <section id="top" data-screen-label="Hero" style="max-width:1240px;margin:0 auto;padding:0 32px;">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:48px;align-items:center;min-height:660px;">
+      <div style="padding:64px 0;">
+        <div data-reveal style="display:flex;align-items:center;gap:12px;margin-bottom:28px;">
+          <span style="width:34px;height:1px;background:var(--color-accent);"></span>
+          <span style="font-family:var(--font-heading);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--color-accent-700);">Clinker-free cement · Udaipur, India</span>
+        </div>
+        <h1 data-reveal data-reveal-delay="60" style="font-family:var(--font-heading);font-weight:600;font-size:clamp(52px,7.4vw,112px);line-height:.86;letter-spacing:-.03em;text-transform:uppercase;margin:0 0 28px;text-wrap:balance;">
+          We took the<br><span style="color:var(--color-accent-600);">fire</span> out<br>of cement
+        </h1>
+        <p data-reveal data-reveal-delay="140" style="max-width:31em;font-size:18px;line-height:1.6;color:rgba(20,28,24,.78);margin:0 0 34px;text-wrap:pretty;">
+          Ordinary cement is limestone burned at 1,450&nbsp;°C. We make cement that is never burned at all — 100% clinker-free, up to <strong style="font-weight:700;color:var(--color-text);">80% less CO₂</strong>, mixed from industrial waste, at a price builders already pay.
+        </p>
+        <div data-reveal data-reveal-delay="200" style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
+          <a href="#problem" class="btn btn-primary blueprint" style="font-size:15px;padding:11px 22px;letter-spacing:.06em;text-transform:uppercase;">
+            <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+            Start with the problem
+          </a>
+          <a href="#math" class="btn btn-secondary" style="font-size:15px;padding:11px 22px;letter-spacing:.06em;text-transform:uppercase;">Run the numbers</a>
+        </div>
+      </div>
+
+      <div style="position:relative;align-self:stretch;min-height:520px;">
+        <div class="blueprint" style="position:absolute;inset:32px 0;">
+          <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+          <canvas data-scene="tower" style="display:block;width:100%;height:100%;cursor:grab;"></canvas>
+          <div style="position:absolute;left:10px;top:10px;font-family:var(--font-heading);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:rgba(20,28,24,.45);">Fig. 01 — slag becomes structure</div>
+          <div style="position:absolute;right:10px;bottom:10px;display:flex;align-items:center;gap:6px;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:rgba(20,28,24,.4);">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3v6M12 21v-6M3 12h6M21 12h-6"></path><circle cx="12" cy="12" r="2.4"></circle></svg>
+            drag to rotate
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div data-reveal style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(50%,168px),1fr));border-top:1px solid var(--color-divider);border-bottom:1px solid var(--color-divider);">
+      <div style="padding:22px 20px 22px 0;">
+        <div style="font-family:var(--font-heading);font-size:38px;line-height:1;letter-spacing:-.02em;"><span data-count="8" data-count-dur="1100">8</span>%</div>
+        <div style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:rgba(20,28,24,.55);margin-top:6px;">of all human CO₂ is cement</div>
+      </div>
+      <div style="padding:22px 20px;border-left:1px solid var(--color-divider);">
+        <div style="font-family:var(--font-heading);font-size:38px;line-height:1;letter-spacing:-.02em;color:var(--color-accent-600);"><span data-count="0">0</span></div>
+        <div style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:rgba(20,28,24,.55);margin-top:6px;">grams of clinker in our bag</div>
+      </div>
+      <div style="padding:22px 20px;border-left:1px solid var(--color-divider);">
+        <div style="font-family:var(--font-heading);font-size:38px;line-height:1;letter-spacing:-.02em;">−<span data-count="80" data-count-dur="1400">80</span>%</div>
+        <div style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:rgba(20,28,24,.55);margin-top:6px;">CO₂ vs. Portland cement</div>
+      </div>
+      <div style="padding:22px 20px;border-left:1px solid var(--color-divider);">
+        <div style="font-family:var(--font-heading);font-size:38px;line-height:1;letter-spacing:-.02em;"><span data-count="13" data-count-dur="1200">13</span> yrs</div>
+        <div style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:rgba(20,28,24,.55);margin-top:6px;">of materials R&amp;D behind it</div>
+      </div>
+      <div style="padding:22px 0 22px 20px;border-left:1px solid var(--color-divider);">
+        <div style="font-family:var(--font-heading);font-size:38px;line-height:1;letter-spacing:-.02em;"><span data-count="5" data-count-dur="900">5</span></div>
+        <div style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:rgba(20,28,24,.55);margin-top:6px;">national awards, 24 months</div>
+      </div>
+    </div>
+
+    <div style="display:flex;justify-content:center;padding:26px 0 78px;">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-600)" stroke-width="1.5" style="animation:nvcHint 2.1s ease-in-out infinite;"><path d="M12 4v15M6 13l6 6 6-6"></path></svg>
+    </div>
+  </section>
+
+  <section id="problem" data-screen-label="The problem" style="background:var(--color-accent-900);color:#eef6f1;padding:104px 0;">
+    <div style="max-width:1240px;margin:0 auto;padding:0 32px;">
+      <div data-reveal style="display:flex;align-items:center;gap:12px;margin-bottom:36px;">
+        <span style="width:34px;height:1px;background:rgba(238,246,241,.5);"></span>
+        <span style="font-family:var(--font-heading);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:rgba(238,246,241,.65);">01 — Scale of the problem</span>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:64px;align-items:start;">
+        <div>
+          <h2 data-reveal style="font-family:var(--font-heading);font-weight:600;font-size:clamp(38px,4.6vw,68px);line-height:.94;letter-spacing:-.025em;text-transform:uppercase;margin:0 0 26px;">If cement were a country,<br>it would be the third-<br>largest emitter on Earth</h2>
+          <p data-reveal data-reveal-delay="80" style="font-size:18px;line-height:1.62;color:rgba(238,246,241,.8);max-width:34em;margin:0 0 20px;text-wrap:pretty;">The world pours 4.1 billion tonnes of cement a year — more of it than anything else we make except water. Every tonne releases roughly 0.9 tonnes of CO₂.</p>
+          <p data-reveal data-reveal-delay="120" style="font-size:18px;line-height:1.62;color:rgba(238,246,241,.8);max-width:34em;margin:0;text-wrap:pretty;">Steel has hydrogen. Cars have batteries. Grids have solar. Cement, until now, had nothing.</p>
+        </div>
+        <div data-reveal data-reveal-from="scale" class="blueprint" style="border-color:rgba(238,246,241,.28);padding:24px;">
+          <i class="corner tl" style="color:rgba(238,246,241,.6);"></i><i class="corner tr" style="color:rgba(238,246,241,.6);"></i><i class="corner bl" style="color:rgba(238,246,241,.6);"></i><i class="corner br" style="color:rgba(238,246,241,.6);"></i>
+          <div style="font-family:var(--font-heading);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:rgba(238,246,241,.55);margin-bottom:16px;">100 tonnes of human CO₂</div>
+          <div data-grid8 style="display:grid;grid-template-columns:repeat(10,1fr);gap:4px;"></div>
+          <div style="display:flex;align-items:center;gap:10px;margin-top:18px;font-size:13px;color:rgba(238,246,241,.75);">
+            <span style="width:12px;height:12px;flex:none;background:var(--color-accent-400);"></span>
+            8 of them left a cement kiln
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" data-screen-label="Why clean energy cannot fix it" style="max-width:1240px;margin:0 auto;padding:104px 32px;">
+    <div data-reveal style="display:flex;align-items:center;gap:12px;margin-bottom:36px;">
+      <span style="width:34px;height:1px;background:var(--color-accent);"></span>
+      <span style="font-family:var(--font-heading);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--color-accent-700);">02 — The part most people miss</span>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:64px;align-items:center;">
+      <div>
+        <h2 data-reveal style="font-family:var(--font-heading);font-weight:600;font-size:clamp(36px,4.2vw,60px);line-height:.94;letter-spacing:-.025em;text-transform:uppercase;margin:0 0 24px;">You cannot fix cement<br>with clean energy</h2>
+        <p data-reveal data-reveal-delay="70" style="font-size:18px;line-height:1.62;color:rgba(20,28,24,.78);margin:0 0 18px;max-width:32em;text-wrap:pretty;">Most of cement's carbon never came from fuel. It came out of the rock.</p>
+        <p data-reveal data-reveal-delay="110" style="font-size:18px;line-height:1.62;color:rgba(20,28,24,.78);margin:0 0 18px;max-width:32em;text-wrap:pretty;">Heat limestone and it splits: calcium oxide stays behind to become clinker, and CO₂ walks out. That single reaction is about 60% of the industry's emissions. Run the kiln on solar and the stone still exhales.</p>
+        <p data-reveal data-reveal-delay="150" style="font-family:var(--font-heading);font-size:26px;line-height:1.25;margin:26px 0 0;max-width:26em;">So the only real fix is to stop making clinker. <span style="color:var(--color-accent-600);">That is the entire company.</span></p>
+      </div>
+
+      <div data-reveal data-reveal-from="right" class="blueprint" style="padding:36px 28px 28px;background:var(--color-surface);">
+        <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family:var(--font-heading);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:rgba(20,28,24,.5);margin-bottom:26px;">Fig. 02 — calcination, in three moves</div>
+        <div style="display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:14px;align-items:center;">
+          <div style="text-align:center;">
+            <div class="blueprint" style="aspect-ratio:1;display:grid;place-items:center;background:#fff;">
+              <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+              <svg width="62" height="62" viewBox="0 0 60 60" fill="none" stroke="var(--color-text)" stroke-width="1.4">
+                <path d="M8 44 L18 22 L42 18 L52 40 L34 52 Z"></path>
+                <path d="M18 22 L34 52M42 18 L34 52M8 44 L42 18"></path>
+              </svg>
+            </div>
+            <div style="font-family:var(--font-heading);font-size:15px;margin-top:10px;letter-spacing:.02em;">Limestone</div>
+            <div style="font-size:11px;letter-spacing:.08em;color:rgba(20,28,24,.5);">CaCO₃</div>
+          </div>
+          <svg width="18" height="14" viewBox="0 0 18 14" fill="none" stroke="var(--color-accent-600)" stroke-width="1.5"><path d="M0 7h16M11 2l5 5-5 5" stroke-dasharray="4 3" style="animation:nvcDash 1.2s linear infinite;"></path></svg>
+          <div style="text-align:center;">
+            <div class="blueprint" style="aspect-ratio:1;display:grid;place-items:center;background:#fff;position:relative;overflow:hidden;">
+              <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+              <svg width="62" height="62" viewBox="0 0 60 60" fill="none" stroke="var(--color-accent-600)" stroke-width="1.4">
+                <path d="M14 46 Q20 30 26 46 Q32 26 38 46 Q42 34 46 46"></path>
+                <path d="M10 52h40"></path>
+                <path d="M22 22 Q26 14 30 22" opacity=".7"></path>
+                <path d="M32 18 Q36 10 40 18" opacity=".5"></path>
+              </svg>
+            </div>
+            <div style="font-family:var(--font-heading);font-size:15px;margin-top:10px;letter-spacing:.02em;">1,450 °C</div>
+            <div style="font-size:11px;letter-spacing:.08em;color:rgba(20,28,24,.5);">the kiln</div>
+          </div>
+          <svg width="18" height="14" viewBox="0 0 18 14" fill="none" stroke="var(--color-accent-600)" stroke-width="1.5"><path d="M0 7h16M11 2l5 5-5 5" stroke-dasharray="4 3" style="animation:nvcDash 1.2s linear infinite;"></path></svg>
+          <div style="text-align:center;">
+            <div class="blueprint" style="aspect-ratio:1;display:grid;place-items:center;background:#fff;position:relative;overflow:hidden;">
+              <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+              <div style="position:absolute;left:50%;bottom:26%;width:9px;height:9px;border-radius:50%;border:1.4px solid var(--color-text);opacity:0;animation:nvcPuff 2.6s ease-out infinite;"></div>
+              <div style="position:absolute;left:36%;bottom:26%;width:7px;height:7px;border-radius:50%;border:1.4px solid var(--color-text);opacity:0;animation:nvcPuff 2.6s ease-out .8s infinite;"></div>
+              <div style="position:absolute;left:62%;bottom:26%;width:6px;height:6px;border-radius:50%;border:1.4px solid var(--color-text);opacity:0;animation:nvcPuff 2.6s ease-out 1.6s infinite;"></div>
+              <svg width="62" height="62" viewBox="0 0 60 60" fill="none" stroke="var(--color-text)" stroke-width="1.4" style="position:relative;">
+                <rect x="14" y="34" width="32" height="18"></rect>
+                <path d="M14 43h32M22 34v18M38 34v18"></path>
+              </svg>
+            </div>
+            <div style="font-family:var(--font-heading);font-size:15px;margin-top:10px;letter-spacing:.02em;">Clinker + CO₂</div>
+            <div style="font-size:11px;letter-spacing:.08em;color:rgba(20,28,24,.5);">CaO + CO₂↑</div>
+          </div>
+        </div>
+        <div style="display:flex;align-items:flex-end;gap:16px;margin-top:30px;padding-top:22px;border-top:1px solid var(--color-divider);">
+          <div style="color:var(--color-accent-700);flex:none;">
+            <svg viewBox="0 0 40 100" width="34" height="85" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" style="overflow:visible;">
+              <circle cx="20" cy="11" r="9"></circle>
+              <path d="M20 20 V58"></path>
+              <g style="transform-origin:20px 30px;animation:nvcPoint 2.4s ease-in-out infinite;"><path d="M20 30 L42 20"></path></g>
+              <path d="M20 30 L6 44"></path>
+              <path d="M20 58 L9 92M20 58 L31 92"></path>
+            </svg>
+          </div>
+          <p style="margin:0;font-size:14px;line-height:1.55;color:rgba(20,28,24,.7);text-wrap:pretty;">Half a tonne of CO₂ per tonne of clinker, before anyone lights the fuel. No amount of renewable electricity touches it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="Two ways to make cement" style="background:var(--color-surface);border-top:1px solid var(--color-divider);border-bottom:1px solid var(--color-divider);">
+    <div style="max-width:1240px;margin:0 auto;padding:96px 32px;">
+      <div data-reveal style="display:flex;align-items:flex-end;justify-content:space-between;gap:40px;flex-wrap:wrap;margin-bottom:40px;">
+        <div>
+          <div style="display:flex;align-items:center;gap:12px;margin-bottom:18px;">
+            <span style="width:34px;height:1px;background:var(--color-accent);"></span>
+            <span style="font-family:var(--font-heading);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--color-accent-700);">03 — Two ways to make cement</span>
+          </div>
+          <h2 style="font-family:var(--font-heading);font-weight:600;font-size:clamp(36px,4.2vw,58px);line-height:.94;letter-spacing:-.025em;text-transform:uppercase;margin:0;">One needs a furnace.<br>One needs a mixer.</h2>
+        </div>
+        <p style="margin:0;max-width:26em;font-size:16px;line-height:1.6;color:rgba(20,28,24,.7);text-wrap:pretty;">Same bag, same strength class, same site crew. The difference is a 60-metre kiln burning at the temperature of lava — and whether it exists at all.</p>
+      </div>
+
+      <div data-reveal data-reveal-from="scale" class="blueprint" style="background:#fff;">
+        <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px;border-bottom:1px solid var(--color-divider);font-family:var(--font-heading);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:rgba(20,28,24,.45);">
+          <span>Fig. 03 — process comparison, drawn to scale</span>
+          <span style="display:flex;align-items:center;gap:6px;">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3v6M12 21v-6M3 12h6M21 12h-6"></path><circle cx="12" cy="12" r="2.4"></circle></svg>
+            drag to rotate
+          </span>
+        </div>
+        <canvas data-scene="process" style="display:block;width:100%;height:420px;cursor:grab;"></canvas>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));border-top:1px solid var(--color-divider);">
+          <div style="padding:26px 28px;">
+            <div style="font-family:var(--font-heading);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:rgba(20,28,24,.45);margin-bottom:10px;">A — the 200-year-old way</div>
+            <h3 style="font-family:var(--font-heading);font-size:27px;margin:0 0 14px;letter-spacing:-.01em;">Quarry · crush · burn · grind</h3>
+            <div style="display:flex;gap:26px;flex-wrap:wrap;margin-bottom:16px;">
+              <div><div style="font-family:var(--font-heading);font-size:30px;line-height:1;">1,450<span style="font-size:17px;"> °C</span></div><div style="font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:rgba(20,28,24,.5);margin-top:4px;">peak kiln temperature</div></div>
+              <div><div style="font-family:var(--font-heading);font-size:30px;line-height:1;">0.90<span style="font-size:17px;"> t</span></div><div style="font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:rgba(20,28,24,.5);margin-top:4px;">CO₂ per tonne cement</div></div>
+            </div>
+            <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(20,28,24,.68);">Fresh limestone out of the ground, fossil heat, and a chemical reaction that emits carbon by design. Capital cost of a new line: hundreds of crores, 30-year payback.</p>
+          </div>
+          <div style="padding:26px 28px;border-left:1px solid var(--color-divider);background:var(--color-accent-100);">
+            <div style="font-family:var(--font-heading);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:10px;">B — the Navocem way</div>
+            <h3 style="font-family:var(--font-heading);font-size:27px;margin:0 0 14px;letter-spacing:-.01em;">Recover · activate · blend</h3>
+            <div style="display:flex;gap:26px;flex-wrap:wrap;margin-bottom:16px;">
+              <div><div style="font-family:var(--font-heading);font-size:30px;line-height:1;color:var(--color-accent-700);">Ambient</div><div style="font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--color-accent-800);opacity:.7;margin-top:4px;">no kiln, no calcination</div></div>
+              <div><div style="font-family:var(--font-heading);font-size:30px;line-height:1;color:var(--color-accent-700);">0.18<span style="font-size:17px;"> t</span></div><div style="font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--color-accent-800);opacity:.7;margin-top:4px;">CO₂ per tonne cement</div></div>
+            </div>
+            <p style="margin:0;font-size:14px;line-height:1.6;color:var(--color-accent-800);">The feedstock is already made: granulated slag and industrial by-product that today gets landfilled. We activate it chemically instead of thermally. Bolt onto an existing grinding unit — months, not decades.</p>
+          </div>
+        </div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,232px),1fr));gap:1px;background:var(--color-divider);margin-top:40px;">
+        <div data-reveal data-reveal-delay="0" style="background:var(--color-surface);padding:24px 22px;">
+          <div style="font-family:var(--font-heading);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:8px;">01</div>
+          <div style="font-family:var(--font-heading);font-size:21px;margin-bottom:8px;">No calcination</div>
+          <p style="margin:0;font-size:14px;line-height:1.55;color:rgba(20,28,24,.68);">Skip the reaction that releases CO₂ from stone. Not reduced — absent.</p>
+        </div>
+        <div data-reveal data-reveal-delay="70" style="background:var(--color-surface);padding:24px 22px;">
+          <div style="font-family:var(--font-heading);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:8px;">02</div>
+          <div style="font-family:var(--font-heading);font-size:21px;margin-bottom:8px;">Waste as feedstock</div>
+          <p style="margin:0;font-size:14px;line-height:1.55;color:rgba(20,28,24,.68);">Steel slag and fly ash are liabilities on someone else's balance sheet. They are our raw material.</p>
+        </div>
+        <div data-reveal data-reveal-delay="140" style="background:var(--color-surface);padding:24px 22px;">
+          <div style="font-family:var(--font-heading);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:8px;">03</div>
+          <div style="font-family:var(--font-heading);font-size:21px;margin-bottom:8px;">A fraction of the energy</div>
+          <p style="margin:0;font-size:14px;line-height:1.55;color:rgba(20,28,24,.68);">Grinding and blending only. Energy is a line item, not the whole business model.</p>
+        </div>
+        <div data-reveal data-reveal-delay="210" style="background:var(--color-surface);padding:24px 22px;">
+          <div style="font-family:var(--font-heading);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:8px;">04</div>
+          <div style="font-family:var(--font-heading);font-size:21px;margin-bottom:8px;">Drop-in, not rip-out</div>
+          <p style="margin:0;font-size:14px;line-height:1.55;color:rgba(20,28,24,.68);">Meets construction benchmarks and pours like OPC. No retraining a single mason.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="Four drawings" style="max-width:1240px;margin:0 auto;padding:100px 32px;">
+    <div data-reveal style="display:flex;align-items:flex-end;justify-content:space-between;gap:40px;flex-wrap:wrap;margin-bottom:44px;">
+      <div>
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:18px;">
+          <span style="width:34px;height:1px;background:var(--color-accent);"></span>
+          <span style="font-family:var(--font-heading);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--color-accent-700);">The same story, in four drawings</span>
+        </div>
+        <h2 style="font-family:var(--font-heading);font-weight:600;font-size:clamp(36px,4.2vw,58px);line-height:.94;letter-spacing:-.025em;text-transform:uppercase;margin:0;">If you remember one page,<br>remember this one</h2>
+      </div>
+      <p style="margin:0;max-width:24em;font-size:16px;line-height:1.6;color:rgba(20,28,24,.7);text-wrap:pretty;">No chemistry degree required. Four panels is the whole company.</p>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:22px;">
+
+      <div data-reveal data-reveal-delay="0" class="blueprint" style="padding:18px;display:flex;flex-direction:column;gap:14px;color:var(--color-text);">
+        <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family:var(--font-heading);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--color-accent-700);">Drawing 01</div>
+        <svg viewBox="0 0 240 170" style="width:100%;height:auto;" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+          <path d="M0 150h240" stroke-opacity=".3"></path>
+          <path d="M114 150 L152 78 L192 150 Z"></path>
+          <path d="M152 78 L170 114 L192 150M133 114 L152 78M143 132h34"></path>
+          <circle cx="66" cy="82" r="10"></circle>
+          <path d="M66 92 v36M66 128 l-13 22M66 128 l14 22M66 104 L48 116"></path>
+          <g style="transform-origin:66px 104px;animation:nvcSwing 1.7s ease-in-out infinite;">
+            <path d="M66 104 L96 94"></path>
+            <path d="M96 94 l16 -13M96 94 l7 16" stroke="var(--color-accent-600)"></path>
+          </g>
+        </svg>
+        <div style="font-family:var(--font-heading);font-size:22px;line-height:1.15;">We dig up a mountain.</div>
+        <p style="margin:0;font-size:14px;line-height:1.55;color:rgba(20,28,24,.68);">Cement starts as fresh limestone — quarried, crushed, hauled. Virgin rock, every tonne.</p>
+      </div>
+
+      <div data-reveal data-reveal-delay="80" class="blueprint" style="padding:18px;display:flex;flex-direction:column;gap:14px;color:var(--color-text);">
+        <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family:var(--font-heading);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--color-accent-700);">Drawing 02</div>
+        <svg viewBox="0 0 240 170" style="width:100%;height:auto;" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+          <path d="M0 150h240" stroke-opacity=".3"></path>
+          <rect x="104" y="100" width="96" height="50"></rect>
+          <path d="M104 126h96M132 100v50M172 100v50M152 100 V82"></path>
+          <rect x="142" y="68" width="20" height="15"></rect>
+          <path d="M116 140 q7 -14 14 0 q7 -16 14 0 q6 -11 12 0" stroke="var(--color-accent-600)" stroke-width="1.4"></path>
+          <g stroke="var(--color-accent-600)" stroke-width="1.5">
+            <circle cx="152" cy="54" r="8" style="animation:nvcPuffS 2.6s ease-out infinite;"></circle>
+            <circle cx="136" cy="48" r="5.5" style="animation:nvcPuffS 2.6s ease-out .85s infinite;"></circle>
+            <circle cx="168" cy="44" r="4.5" style="animation:nvcPuffS 2.6s ease-out 1.7s infinite;"></circle>
+          </g>
+          <circle cx="48" cy="88" r="10"></circle>
+          <path d="M48 98 v34M48 132 l-14 18M48 132 l13 18M48 108 L28 96M48 108 L68 118"></path>
+        </svg>
+        <div style="font-family:var(--font-heading);font-size:22px;line-height:1.15;">We set it on fire. The rock exhales.</div>
+        <p style="margin:0;font-size:14px;line-height:1.55;color:rgba(20,28,24,.68);">At 1,450 °C the stone gives up its carbon. That CO₂ is chemistry, not fuel — a cleaner furnace does not remove it.</p>
+      </div>
+
+      <div data-reveal data-reveal-delay="160" class="blueprint" style="padding:18px;display:flex;flex-direction:column;gap:14px;color:var(--color-text);">
+        <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family:var(--font-heading);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--color-accent-700);">Drawing 03</div>
+        <svg viewBox="0 0 240 170" style="width:100%;height:auto;" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+          <path d="M0 150h240" stroke-opacity=".3"></path>
+          <path d="M182 34h52M190 34 L206 72h24 L238 34"></path>
+          <g stroke="var(--color-accent-600)">
+            <rect x="212" y="78" width="7" height="7" style="animation:nvcFall 1.5s linear infinite;"></rect>
+            <rect x="220" y="78" width="5" height="5" style="animation:nvcFall 1.5s linear .5s infinite;"></rect>
+            <rect x="205" y="78" width="5" height="5" style="animation:nvcFall 1.5s linear 1s infinite;"></rect>
+          </g>
+          <path d="M188 150 L216 118 L244 150" stroke="var(--color-accent-600)" stroke-opacity=".8"></path>
+          <g stroke="var(--color-accent-600)">
+            <circle cx="120" cy="118" r="26"></circle>
+            <g style="transform-origin:120px 118px;animation:nvcRoll 5s linear infinite;">
+              <path d="M120 92 v52M94 118 h52M102 100 L138 136M138 100 L102 136" stroke-width="1.2" stroke-opacity=".65"></path>
+            </g>
+          </g>
+          <path d="M150 130 h30" stroke-dasharray="5 4" stroke="var(--color-accent-600)" style="animation:nvcDash 1.3s linear infinite;"></path>
+          <circle cx="46" cy="84" r="10"></circle>
+          <path d="M46 94 v34M46 128 l-14 22M46 128 l14 22M46 106 L72 116"></path>
+          <path d="M76 112 h24 l-5 16 h-19 z"></path>
+          <circle cx="86" cy="140" r="7"></circle>
+        </svg>
+        <div style="font-family:var(--font-heading);font-size:22px;line-height:1.15;">So we started at the other end.</div>
+        <p style="margin:0;font-size:14px;line-height:1.55;color:rgba(20,28,24,.68);">Steel mills already make a glassy waste with the right chemistry. We collect it, activate it cold, and grind it.</p>
+      </div>
+
+      <div data-reveal data-reveal-delay="240" class="blueprint" style="padding:18px;display:flex;flex-direction:column;gap:14px;color:var(--color-text);background:var(--color-accent-100);">
+        <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family:var(--font-heading);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--color-accent-700);">Drawing 04</div>
+        <svg viewBox="0 0 240 170" style="width:100%;height:auto;" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+          <path d="M0 150h240" stroke-opacity=".3"></path>
+          <g stroke="var(--color-accent-700)">
+            <path d="M120 150 h108M120 126 h108M120 102 h108M120 78 h96"></path>
+            <path d="M120 126 v24M156 126 v24M192 126 v24M228 126 v24M138 102 v24M174 102 v24M210 102 v24M120 78 v24M156 78 v24M192 78 v24M138 54 v24M174 54 v24M138 54 h36"></path>
+          </g>
+          <g style="animation:nvcPlace 2.4s ease-in-out infinite;">
+            <rect x="180" y="56" width="34" height="20" stroke="var(--color-accent-700)"></rect>
+          </g>
+          <circle cx="60" cy="70" r="10"></circle>
+          <path d="M60 80 v36M60 116 l-14 34M60 116 l15 34"></path>
+          <g style="transform-origin:60px 92px;animation:nvcSwing 2.4s ease-in-out infinite;">
+            <path d="M60 92 L92 76"></path>
+          </g>
+          <path d="M60 92 L40 104"></path>
+          <path d="M18 118 h30 l-4 32 h-22 z" stroke="var(--color-accent-700)"></path>
+          <path d="M24 128 h18" stroke="var(--color-accent-700)" stroke-opacity=".6"></path>
+        </svg>
+        <div style="font-family:var(--font-heading);font-size:22px;line-height:1.15;">Same wall. No fire.</div>
+        <p style="margin:0;font-size:14px;line-height:1.55;color:var(--color-accent-800);">The mason cannot tell the difference. The atmosphere can. Same price, same pour, same strength class.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="math" data-screen-label="A tonne of CO2 at actual size" style="max-width:1240px;margin:0 auto;padding:104px 32px;">
+    <div data-reveal style="display:flex;align-items:center;gap:12px;margin-bottom:34px;">
+      <span style="width:34px;height:1px;background:var(--color-accent);"></span>
+      <span style="font-family:var(--font-heading);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--color-accent-700);">04 — Make it physical</span>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:56px;align-items:center;">
+      <div>
+        <h2 data-reveal style="font-family:var(--font-heading);font-weight:600;font-size:clamp(36px,4.2vw,58px);line-height:.94;letter-spacing:-.025em;text-transform:uppercase;margin:0 0 24px;">A tonne of CO₂,<br>at actual size</h2>
+        <p data-reveal data-reveal-delay="70" style="font-size:18px;line-height:1.62;color:rgba(20,28,24,.78);margin:0 0 18px;text-wrap:pretty;">Carbon is invisible, so nobody argues with it. But a tonne of CO₂ is a real object: 556 cubic metres of gas — a cube 8.2 metres on a side. Taller than a two-storey house.</p>
+        <p data-reveal data-reveal-delay="110" style="font-size:18px;line-height:1.62;color:rgba(20,28,24,.78);margin:0 0 28px;text-wrap:pretty;">Here it is beside a person. Now pick what you are building, and watch what ordinary cement costs the sky.</p>
+        <div data-reveal data-reveal-delay="150" style="display:flex;flex-direction:column;gap:1px;background:var(--color-divider);border:1px solid var(--color-divider);">
+          <button data-co2="0" style="all:unset;cursor:pointer;padding:14px 18px;background:#fff;display:flex;align-items:baseline;gap:12px;font-family:var(--font-body);">
+            <span style="font-family:var(--font-heading);font-size:19px;letter-spacing:.02em;">One tonne</span>
+            <span style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:rgba(20,28,24,.5);margin-left:auto;">1 cube</span>
+          </button>
+          <button data-co2="1" style="all:unset;cursor:pointer;padding:14px 18px;background:#fff;display:flex;align-items:baseline;gap:12px;font-family:var(--font-body);">
+            <span style="font-family:var(--font-heading);font-size:19px;letter-spacing:.02em;">A family home</span>
+            <span style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:rgba(20,28,24,.5);margin-left:auto;">14 cubes</span>
+          </button>
+          <button data-co2="2" style="all:unset;cursor:pointer;padding:14px 18px;background:#fff;display:flex;align-items:baseline;gap:12px;font-family:var(--font-body);">
+            <span style="font-family:var(--font-heading);font-size:19px;letter-spacing:.02em;">One apartment tower</span>
+            <span style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:rgba(20,28,24,.5);margin-left:auto;">120 cubes</span>
+          </button>
+        </div>
+        <p data-reveal data-reveal-delay="180" style="font-size:13px;line-height:1.55;color:rgba(20,28,24,.5);margin:16px 0 0;">Green cubes are what remains after switching to Navocem. Grey cubes are what you never emit.</p>
+      </div>
+
+      <div data-reveal data-reveal-from="right" class="blueprint" style="background:var(--color-surface);">
+        <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:12px 16px;border-bottom:1px solid var(--color-divider);font-family:var(--font-heading);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:rgba(20,28,24,.45);">
+          <span>Fig. 04 — CO₂ volume, 1:1</span>
+          <span data-co2-label>1 t · 8.2 m cube · person = 1.75 m</span>
+        </div>
+        <canvas data-scene="co2" style="display:block;width:100%;height:470px;cursor:grab;"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" data-screen-label="Products" style="background:var(--color-accent-900);color:#eef6f1;padding:100px 0;">
+    <div style="max-width:1240px;margin:0 auto;padding:0 32px;">
+      <div data-reveal style="display:flex;align-items:flex-end;justify-content:space-between;gap:40px;flex-wrap:wrap;margin-bottom:44px;">
+        <div>
+          <div style="display:flex;align-items:center;gap:12px;margin-bottom:18px;">
+            <span style="width:34px;height:1px;background:rgba(238,246,241,.5);"></span>
+            <span style="font-family:var(--font-heading);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:rgba(238,246,241,.65);">05 — What ships today</span>
+          </div>
+          <h2 style="font-family:var(--font-heading);font-weight:600;font-size:clamp(36px,4.2vw,58px);line-height:.94;letter-spacing:-.025em;text-transform:uppercase;margin:0;">Four products,<br>already in bags</h2>
+        </div>
+        <p style="margin:0;max-width:24em;font-size:16px;line-height:1.6;color:rgba(238,246,241,.75);text-wrap:pretty;">This is not a pilot line or a lab curiosity. It is a catalogue, with spec sheets, sold to real sites.</p>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,236px),1fr));gap:22px;">
+        <div data-reveal data-reveal-delay="0" class="blueprint" style="border-color:rgba(238,246,241,.28);padding:22px;display:flex;flex-direction:column;gap:12px;min-height:290px;">
+          <i class="corner tl" style="color:rgba(238,246,241,.55);"></i><i class="corner tr" style="color:rgba(238,246,241,.55);"></i><i class="corner bl" style="color:rgba(238,246,241,.55);"></i><i class="corner br" style="color:rgba(238,246,241,.55);"></i>
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-400)" stroke-width="1.5"><path d="M3 8l9-5 9 5v8l-9 5-9-5V8z"></path><path d="M3 8l9 5 9-5M12 13v8"></path></svg>
+          <div style="font-family:var(--font-heading);font-size:24px;letter-spacing:.01em;">Navolve</div>
+          <div style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--color-accent-400);">Structural · clinker-free</div>
+          <p style="margin:0;font-size:14px;line-height:1.55;color:rgba(238,246,241,.75);flex:1;">The flagship green cement. High-strength, clinker-free, poured exactly like OPC on exactly the same schedule.</p>
+          <div style="font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:rgba(238,246,241,.55);border-top:1px solid rgba(238,246,241,.2);padding-top:12px;">−80% CO₂</div>
+        </div>
+        <div data-reveal data-reveal-delay="80" class="blueprint" style="border-color:rgba(238,246,241,.28);padding:22px;display:flex;flex-direction:column;gap:12px;min-height:290px;">
+          <i class="corner tl" style="color:rgba(238,246,241,.55);"></i><i class="corner tr" style="color:rgba(238,246,241,.55);"></i><i class="corner bl" style="color:rgba(238,246,241,.55);"></i><i class="corner br" style="color:rgba(238,246,241,.55);"></i>
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-400)" stroke-width="1.5"><path d="M4 20V9l8-5 8 5v11"></path><path d="M4 20h16M9 20v-6h6v6"></path></svg>
+          <div style="font-family:var(--font-heading);font-size:24px;letter-spacing:.01em;">Navosil</div>
+          <div style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--color-accent-400);">Binder · cement-free</div>
+          <p style="margin:0;font-size:14px;line-height:1.55;color:rgba(238,246,241,.75);flex:1;">A cement-free binder for plaster and masonry work, where durability matters more than headline strength.</p>
+          <div style="font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:rgba(238,246,241,.55);border-top:1px solid rgba(238,246,241,.2);padding-top:12px;">No OPC required</div>
+        </div>
+        <div data-reveal data-reveal-delay="160" class="blueprint" style="border-color:rgba(238,246,241,.28);padding:22px;display:flex;flex-direction:column;gap:12px;min-height:290px;">
+          <i class="corner tl" style="color:rgba(238,246,241,.55);"></i><i class="corner tr" style="color:rgba(238,246,241,.55);"></i><i class="corner bl" style="color:rgba(238,246,241,.55);"></i><i class="corner br" style="color:rgba(238,246,241,.55);"></i>
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-400)" stroke-width="1.5"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 3.5v17M3.5 12h17"></path></svg>
+          <div style="font-family:var(--font-heading);font-size:24px;letter-spacing:.01em;">GGBFS+</div>
+          <div style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--color-accent-400);">SCM · enhanced slag</div>
+          <p style="margin:0;font-size:14px;line-height:1.55;color:rgba(238,246,241,.75);flex:1;">Ground granulated blast-furnace slag, chemically enhanced. The gateway product: cement plants can buy it tomorrow.</p>
+          <div style="font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:rgba(238,246,241,.55);border-top:1px solid rgba(238,246,241,.2);padding-top:12px;">Drop-in replacement</div>
+        </div>
+        <div data-reveal data-reveal-delay="240" class="blueprint" style="border-color:rgba(238,246,241,.28);padding:22px;display:flex;flex-direction:column;gap:12px;min-height:290px;">
+          <i class="corner tl" style="color:rgba(238,246,241,.55);"></i><i class="corner tr" style="color:rgba(238,246,241,.55);"></i><i class="corner bl" style="color:rgba(238,246,241,.55);"></i><i class="corner br" style="color:rgba(238,246,241,.55);"></i>
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-400)" stroke-width="1.5"><circle cx="8" cy="8" r="3.2"></circle><circle cx="16.5" cy="13" r="2.2"></circle><circle cx="9" cy="17" r="1.6"></circle><circle cx="17" cy="6" r="1.3"></circle></svg>
+          <div style="font-family:var(--font-heading);font-size:24px;letter-spacing:.01em;">Ultrafine GGBFS+</div>
+          <div style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--color-accent-400);">SCM · high fineness</div>
+          <p style="margin:0;font-size:14px;line-height:1.55;color:rgba(238,246,241,.75);flex:1;">Micron-scale fineness for high-performance concrete — the grade that normally means imported micro-silica.</p>
+          <div style="font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:rgba(238,246,241,.55);border-top:1px solid rgba(238,246,241,.2);padding-top:12px;">Import substitution</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section data-screen-label="Carbon credit calculator" style="max-width:1240px;margin:0 auto;padding:104px 32px;">
+    <div data-reveal style="display:flex;align-items:center;gap:12px;margin-bottom:34px;">
+      <span style="width:34px;height:1px;background:var(--color-accent);"></span>
+      <span style="font-family:var(--font-heading);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--color-accent-700);">06 — Does it pay?</span>
+    </div>
+    <h2 data-reveal style="font-family:var(--font-heading);font-weight:600;font-size:clamp(36px,4.2vw,58px);line-height:.94;letter-spacing:-.025em;text-transform:uppercase;margin:0 0 14px;max-width:20em;">Green is a discount,<br>not a premium</h2>
+    <p data-reveal data-reveal-delay="60" style="font-size:18px;line-height:1.6;color:rgba(20,28,24,.75);max-width:44em;margin:0 0 40px;text-wrap:pretty;">Every tonne of clinker a builder skips is a tonne of CO₂ they can sell. Move the slider to your annual cement volume.</p>
+
+    <div data-reveal data-reveal-from="scale" class="blueprint" style="background:var(--color-surface);padding:34px;">
+      <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:48px;align-items:center;">
+        <div>
+          <div style="font-family:var(--font-heading);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:rgba(20,28,24,.5);margin-bottom:12px;">Cement used per year</div>
+          <div style="display:flex;align-items:baseline;gap:8px;margin-bottom:6px;">
+            <span style="font-family:var(--font-heading);font-size:56px;line-height:1;letter-spacing:-.02em;"><span data-bind="tonnesLabel">541</span></span>
+            <span style="font-family:var(--font-heading);font-size:20px;color:rgba(20,28,24,.55);">tonnes</span>
+          </div>
+          <input type="range" min="0" max="1000" step="1" value="541" data-tonnes style="width:100%;margin:18px 0 8px;accent-color:var(--color-accent);height:22px;cursor:pointer;">
+          <div style="display:flex;justify-content:space-between;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:rgba(20,28,24,.45);margin-bottom:30px;">
+            <span>one villa</span><span>a housing block</span><span>a metro line</span>
+          </div>
+
+          <div style="font-family:var(--font-heading);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:rgba(20,28,24,.5);margin-bottom:10px;">Carbon price assumption</div>
+          <div style="display:flex;gap:1px;background:var(--color-divider);border:1px solid var(--color-divider);">
+            <button data-credit="700" style="all:unset;flex:1;text-align:center;cursor:pointer;padding:11px 8px;background:#fff;font-family:var(--font-heading);font-size:15px;">₹700</button>
+            <button data-credit="1600" style="all:unset;flex:1;text-align:center;cursor:pointer;padding:11px 8px;background:#fff;font-family:var(--font-heading);font-size:15px;">₹1,600</button>
+            <button data-credit="3500" style="all:unset;flex:1;text-align:center;cursor:pointer;padding:11px 8px;background:#fff;font-family:var(--font-heading);font-size:15px;">₹3,500</button>
+          </div>
+          <div style="font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:rgba(20,28,24,.45);margin-top:8px;">per tonne CO₂ — voluntary · compliance · EU CBAM</div>
+        </div>
+
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:1px;background:var(--color-divider);border:1px solid var(--color-divider);">
+          <div style="background:#fff;padding:26px 24px;">
+            <div style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(20,28,24,.5);margin-bottom:12px;">CO₂ avoided per year</div>
+            <div style="font-family:var(--font-heading);font-size:46px;line-height:1;letter-spacing:-.02em;color:var(--color-accent-700);"><span data-bind="co2Label">390</span></div>
+            <div style="font-family:var(--font-heading);font-size:16px;color:rgba(20,28,24,.55);margin-top:4px;">tonnes</div>
+          </div>
+          <div style="background:#fff;padding:26px 24px;">
+            <div style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(20,28,24,.5);margin-bottom:12px;">Credit value per year</div>
+            <div style="font-family:var(--font-heading);font-size:46px;line-height:1;letter-spacing:-.02em;"><span data-bind="moneyLabel">₹6.23</span></div>
+            <div style="font-family:var(--font-heading);font-size:16px;color:rgba(20,28,24,.55);margin-top:4px;"><span data-bind="moneyUnit">lakh rupees</span></div>
+          </div>
+          <div style="background:#fff;padding:26px 24px;grid-column:1/-1;display:flex;align-items:center;gap:22px;">
+            <div style="display:flex;align-items:flex-end;gap:4px;flex:none;color:var(--color-accent-600);">
+              <svg viewBox="0 0 40 100" width="20" height="52" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"><circle cx="20" cy="11" r="9"></circle><path d="M20 20 V58M20 30 L4 42M20 30 L36 42M20 58 L8 92M20 58 L32 92"></path></svg>
+              <svg viewBox="0 0 40 100" width="20" height="52" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" style="opacity:.7;"><circle cx="20" cy="11" r="9"></circle><path d="M20 20 V58M20 30 L4 42M20 30 L36 42M20 58 L8 92M20 58 L32 92"></path></svg>
+              <svg viewBox="0 0 40 100" width="20" height="52" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" style="opacity:.42;"><circle cx="20" cy="11" r="9"></circle><path d="M20 20 V58M20 30 L4 42M20 30 L36 42M20 58 L8 92M20 58 L32 92"></path></svg>
+            </div>
+            <div>
+              <div style="font-family:var(--font-heading);font-size:24px;line-height:1.15;">Same as <span data-bind="peopleLabel">205</span> people going carbon-neutral for a year.</div>
+              <div style="font-size:12px;color:rgba(20,28,24,.5);margin-top:6px;">Assumes 0.90 t CO₂/t for OPC, 0.18 t CO₂/t for Navocem, and 1.9 t of annual footprint per person in India.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+
+  <section data-screen-label="Where each percent comes from" style="background:var(--color-surface);border-top:1px solid var(--color-divider);border-bottom:1px solid var(--color-divider);">
+    <div style="max-width:1240px;margin:0 auto;padding:96px 32px;">
+      <div data-reveal style="display:flex;align-items:flex-end;justify-content:space-between;gap:40px;flex-wrap:wrap;margin-bottom:44px;">
+        <div>
+          <div style="display:flex;align-items:center;gap:12px;margin-bottom:18px;">
+            <span style="width:34px;height:1px;background:var(--color-accent);"></span>
+            <span style="font-family:var(--font-heading);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--color-accent-700);">07 — Show your working</span>
+          </div>
+          <h2 style="font-family:var(--font-heading);font-weight:600;font-size:clamp(36px,4.2vw,58px);line-height:.94;letter-spacing:-.025em;text-transform:uppercase;margin:0;">Where each of<br>the 80 percent<br>comes from</h2>
+        </div>
+        <p style="margin:0;max-width:26em;font-size:16px;line-height:1.6;color:rgba(20,28,24,.7);text-wrap:pretty;">"−80% CO₂" is a claim until it is a subtraction. Here is the whole subtraction, per tonne of cement, from 0.90 t down to 0.18 t.</p>
+      </div>
+
+      <div data-reveal data-reveal-from="scale" class="blueprint" style="background:#fff;padding:0;">
+        <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:12px 18px;border-bottom:1px solid var(--color-divider);font-family:var(--font-heading);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:rgba(20,28,24,.45);">
+          <span>Fig. 05 — emissions waterfall, kg CO₂ per tonne of cement</span>
+          <span>OPC baseline 900 kg</span>
+        </div>
+
+        <div style="padding:30px 18px 8px;">
+          <div data-wf style="display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,3fr) auto;gap:0 20px;align-items:center;"></div>
+        </div>
+
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));border-top:1px solid var(--color-divider);">
+          <div style="padding:22px 24px;">
+            <div style="font-family:var(--font-heading);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:rgba(20,28,24,.5);margin-bottom:8px;">The big one — 60 points</div>
+            <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(20,28,24,.7);">Calcination is deleted, not improved. No limestone is decomposed anywhere in our process, so the reaction that emits 540 kg never happens.</p>
+          </div>
+          <div style="padding:22px 24px;border-left:1px solid var(--color-divider);">
+            <div style="font-family:var(--font-heading);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:rgba(20,28,24,.5);margin-bottom:8px;">Then fuel — 13 points</div>
+            <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(20,28,24,.7);">No kiln means no coal, no petcoke, no 1,450 °C flame. Thermal energy demand collapses to near zero.</p>
+          </div>
+          <div style="padding:22px 24px;border-left:1px solid var(--color-divider);">
+            <div style="font-family:var(--font-heading);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:rgba(20,28,24,.5);margin-bottom:8px;">What is left — 180 kg</div>
+            <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(20,28,24,.7);">Grinding electricity, activators and freight. It shrinks further on renewable power — and unlike clinker, it is a number that <em>can</em> be decarbonised.</p>
+          </div>
+        </div>
+      </div>
+      <p data-reveal style="font-size:12px;line-height:1.6;color:rgba(20,28,24,.45);margin:16px 0 0;max-width:60em;">Baseline of 0.90 t CO₂ per tonne of OPC is the industry-standard figure; the split between calcination, thermal fuel and quarry/haulage follows conventional cement LCA. Product-specific figures are certified in the data room.</p>
+    </div>
+  </section>
+
+  <section data-screen-label="Cost per bag" style="max-width:1240px;margin:0 auto;padding:100px 32px;">
+    <div data-reveal style="display:flex;align-items:center;gap:12px;margin-bottom:34px;">
+      <span style="width:34px;height:1px;background:var(--color-accent);"></span>
+      <span style="font-family:var(--font-heading);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--color-accent-700);">08 — The only question a buyer asks</span>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:56px;align-items:start;">
+      <div>
+        <h2 data-reveal style="font-family:var(--font-heading);font-weight:600;font-size:clamp(36px,4.2vw,58px);line-height:.94;letter-spacing:-.025em;text-transform:uppercase;margin:0 0 24px;">"What does it<br>cost per bag?"</h2>
+        <p data-reveal data-reveal-delay="70" style="font-size:18px;line-height:1.62;color:rgba(20,28,24,.78);margin:0 0 18px;text-wrap:pretty;">Green products usually answer this badly. We answer it the boring way: at parity, sometimes under.</p>
+        <p data-reveal data-reveal-delay="110" style="font-size:18px;line-height:1.62;color:rgba(20,28,24,.78);margin:0 0 24px;text-wrap:pretty;">The reason is structural, not promotional. Our input is a by-product that steel plants pay to move. We have no kiln to fuel and no quarry to run. Cost advantage is in the process, so it survives scale instead of evaporating at it.</p>
+        <div data-reveal data-reveal-delay="150" class="blueprint" style="padding:22px;background:var(--color-accent-100);">
+          <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+          <div style="font-family:var(--font-heading);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:10px;">For a plant operator</div>
+          <p style="margin:0;font-size:15px;line-height:1.6;color:var(--color-accent-800);">No new kiln line. No new mason training. GGBFS+ and Ultrafine drop into an existing grinding and packing unit and ship under your own brand if you want them to.</p>
+        </div>
+      </div>
+
+      <div data-reveal data-reveal-from="right" class="blueprint" style="padding:0;background:var(--color-surface);">
+        <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="padding:12px 18px;border-bottom:1px solid var(--color-divider);font-family:var(--font-heading);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:rgba(20,28,24,.45);">Fig. 06 — indicative delivered cost, north-west India</div>
+        <table class="table" style="margin:0;">
+          <thead>
+            <tr><th style="text-align:left;">Basis</th><th style="text-align:right;">OPC 53</th><th style="text-align:right;">Navolve</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Per 50 kg bag</td><td style="text-align:right;">₹390 – 430</td><td style="text-align:right;font-family:var(--font-heading);font-size:17px;color:var(--color-accent-700);">at parity</td></tr>
+            <tr><td>Per tonne, ex-works</td><td style="text-align:right;">₹7,800 – 8,600</td><td style="text-align:right;font-family:var(--font-heading);font-size:17px;color:var(--color-accent-700);">at parity</td></tr>
+            <tr><td>Per m³ of M25 concrete</td><td style="text-align:right;">₹4,900</td><td style="text-align:right;font-family:var(--font-heading);font-size:17px;color:var(--color-accent-700);">at parity</td></tr>
+            <tr><td>CO₂ per m³ of M25</td><td style="text-align:right;">297 kg</td><td style="text-align:right;font-family:var(--font-heading);font-size:17px;color:var(--color-accent-700);">59 kg</td></tr>
+            <tr><td>Credit value per m³ @ ₹1,600/t</td><td style="text-align:right;">—</td><td style="text-align:right;font-family:var(--font-heading);font-size:17px;color:var(--color-accent-700);">+₹381</td></tr>
+          </tbody>
+        </table>
+        <div style="padding:18px;border-top:1px solid var(--color-divider);display:flex;align-items:flex-end;gap:18px;">
+          <div style="color:var(--color-accent-600);flex:none;">
+            <svg viewBox="0 0 40 100" width="30" height="76" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" style="overflow:visible;">
+              <circle cx="20" cy="11" r="9"></circle><path d="M20 20 V58"></path>
+              <g style="transform-origin:20px 30px;animation:nvcPoint 2.6s ease-in-out infinite;"><path d="M20 30 L44 34"></path></g>
+              <path d="M20 30 L4 42M20 58 L8 92M20 58 L32 92"></path>
+            </svg>
+          </div>
+          <p style="margin:0;font-size:13px;line-height:1.6;color:rgba(20,28,24,.6);">Same price on the invoice. A fifth of the carbon on the certificate. That last row is the builder's margin — and it did not exist five years ago.</p>
+        </div>
+      </div>
+    </div>
+    <p data-reveal style="font-size:12px;line-height:1.6;color:rgba(20,28,24,.45);margin:22px 0 0;max-width:62em;">Prices are indicative market ranges for illustration, not quotations; concrete figures assume a standard M25 mix at 340 kg of cementitious content. Contracted pricing and third-party test certificates are in the data room.</p>
+  </section>
+
+  <section id="traction" data-screen-label="Traction and awards" style="border-top:1px solid var(--color-divider);">
+    <div style="max-width:1240px;margin:0 auto;padding:96px 32px 0;">
+      <div data-reveal style="display:flex;align-items:center;gap:12px;margin-bottom:34px;">
+        <span style="width:34px;height:1px;background:var(--color-accent);"></span>
+        <span style="font-family:var(--font-heading);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--color-accent-700);">07 — Somebody else already checked</span>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:56px;align-items:start;">
+        <h2 data-reveal style="font-family:var(--font-heading);font-weight:600;font-size:clamp(36px,4.2vw,58px);line-height:.94;letter-spacing:-.025em;text-transform:uppercase;margin:0;">Five national<br>awards in<br>twenty-four<br>months</h2>
+        <div style="display:flex;flex-direction:column;">
+          <div data-reveal data-reveal-delay="0" style="display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:baseline;padding:20px 0;border-top:1px solid var(--color-divider);">
+            <span style="font-family:var(--font-heading);font-size:13px;letter-spacing:.1em;color:var(--color-accent-700);">2026</span>
+            <span style="font-family:var(--font-heading);font-size:23px;line-height:1.2;">Innovation Zero Award</span>
+            <span class="tag tag-accent">Winner</span>
+          </div>
+          <div data-reveal data-reveal-delay="60" style="display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:baseline;padding:20px 0;border-top:1px solid var(--color-divider);">
+            <span style="font-family:var(--font-heading);font-size:13px;letter-spacing:.1em;color:var(--color-accent-700);">2026</span>
+            <span style="font-family:var(--font-heading);font-size:23px;line-height:1.2;">CASCA Climate Action &amp; Sustainability Award</span>
+            <span class="tag tag-accent">Winner</span>
+          </div>
+          <div data-reveal data-reveal-delay="120" style="display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:baseline;padding:20px 0;border-top:1px solid var(--color-divider);">
+            <span style="font-family:var(--font-heading);font-size:13px;letter-spacing:.1em;color:var(--color-accent-700);">2026</span>
+            <span style="font-family:var(--font-heading);font-size:23px;line-height:1.2;">BSG Awards — Sustainable Technology &amp; Innovation</span>
+            <span class="tag tag-accent">Winner</span>
+          </div>
+          <div data-reveal data-reveal-delay="180" style="display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:baseline;padding:20px 0;border-top:1px solid var(--color-divider);">
+            <span style="font-family:var(--font-heading);font-size:13px;letter-spacing:.1em;color:var(--color-accent-700);">2025</span>
+            <span style="font-family:var(--font-heading);font-size:23px;line-height:1.2;">ICR Awards — Special Jury Recognition</span>
+            <span class="tag tag-outline">Recognised</span>
+          </div>
+          <div data-reveal data-reveal-delay="240" style="display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:baseline;padding:20px 0;border-top:1px solid var(--color-divider);border-bottom:1px solid var(--color-divider);">
+            <span style="font-family:var(--font-heading);font-size:13px;letter-spacing:.1em;color:var(--color-accent-700);">2025</span>
+            <span style="font-family:var(--font-heading);font-size:23px;line-height:1.2;">SDG 9 Award — Industry, Innovation &amp; Infrastructure</span>
+            <span class="tag tag-accent">Silver</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="overflow:hidden;margin-top:72px;padding:22px 0;border-top:1px solid var(--color-divider);border-bottom:1px solid var(--color-divider);background:var(--color-surface);">
+      <div style="display:flex;width:max-content;animation:nvcMarquee 34s linear infinite;">
+        <div style="display:flex;align-items:center;gap:56px;padding-right:56px;font-family:var(--font-heading);font-size:20px;letter-spacing:.14em;text-transform:uppercase;color:rgba(20,28,24,.42);white-space:nowrap;">
+          <span>100% clinker-free</span><span style="color:var(--color-accent);">✦</span><span>zero calcination</span><span style="color:var(--color-accent);">✦</span><span>industrial waste in, cement out</span><span style="color:var(--color-accent);">✦</span><span>six companies, thirteen years</span><span style="color:var(--color-accent);">✦</span><span>meets construction benchmarks</span><span style="color:var(--color-accent);">✦</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:56px;padding-right:56px;font-family:var(--font-heading);font-size:20px;letter-spacing:.14em;text-transform:uppercase;color:rgba(20,28,24,.42);white-space:nowrap;" aria-hidden="true">
+          <span>100% clinker-free</span><span style="color:var(--color-accent);">✦</span><span>zero calcination</span><span style="color:var(--color-accent);">✦</span><span>industrial waste in, cement out</span><span style="color:var(--color-accent);">✦</span><span>six companies, thirteen years</span><span style="color:var(--color-accent);">✦</span><span>meets construction benchmarks</span><span style="color:var(--color-accent);">✦</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="Lineage" style="max-width:1240px;margin:0 auto;padding:96px 32px;">
+    <div data-reveal style="display:flex;align-items:flex-end;justify-content:space-between;gap:40px;flex-wrap:wrap;margin-bottom:44px;">
+      <div>
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:18px;">
+          <span style="width:34px;height:1px;background:var(--color-accent);"></span>
+          <span style="font-family:var(--font-heading);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--color-accent-700);">08 — Where this came from</span>
+        </div>
+        <h2 style="font-family:var(--font-heading);font-weight:600;font-size:clamp(36px,4.2vw,58px);line-height:.94;letter-spacing:-.025em;text-transform:uppercase;margin:0;">Thirteen years of<br>the same stubborn idea</h2>
+      </div>
+      <p style="margin:0;max-width:26em;font-size:16px;line-height:1.6;color:rgba(20,28,24,.7);text-wrap:pretty;">Navocem is not a first attempt. It is the sixth company in a line that has been replacing clinker since 2012 — each one a piece of the supply chain we now own end to end.</p>
+    </div>
+
+    <div style="display:flex;flex-direction:column;">
+      <div data-reveal data-reveal-delay="0" data-line style="display:grid;grid-template-columns:96px 1fr;gap:28px;border-top:1px solid var(--color-divider);padding:24px 0;">
+        <div style="font-family:var(--font-heading);font-size:26px;line-height:1;color:var(--color-accent-700);">2012</div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px;align-items:baseline;">
+          <div style="font-family:var(--font-heading);font-size:22px;letter-spacing:.02em;">Ecomaterials India</div>
+          <p style="margin:0;font-size:15px;line-height:1.6;color:rgba(20,28,24,.7);">Eco-friendly plasters. The first proof that a building material could be greener without being worse.</p>
+        </div>
+      </div>
+      <div data-reveal data-reveal-delay="60" style="display:grid;grid-template-columns:96px 1fr;gap:28px;border-top:1px solid var(--color-divider);padding:24px 0;">
+        <div style="font-family:var(--font-heading);font-size:26px;line-height:1;color:var(--color-accent-700);">2018</div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px;align-items:baseline;">
+          <div style="font-family:var(--font-heading);font-size:22px;letter-spacing:.02em;">Navoday Sciences</div>
+          <p style="margin:0;font-size:15px;line-height:1.6;color:rgba(20,28,24,.7);">The research arm. Green cements and cement-free binders move from formulation to product.</p>
+        </div>
+      </div>
+      <div data-reveal data-reveal-delay="120" style="display:grid;grid-template-columns:96px 1fr;gap:28px;border-top:1px solid var(--color-divider);padding:24px 0;">
+        <div style="font-family:var(--font-heading);font-size:26px;line-height:1;color:var(--color-accent-700);">2018</div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px;align-items:baseline;">
+          <div style="font-family:var(--font-heading);font-size:22px;letter-spacing:.02em;">Natural Cemeco</div>
+          <p style="margin:0;font-size:15px;line-height:1.6;color:rgba(20,28,24,.7);">Fly ash and steel slag routed into real infrastructure work. The feedstock relationships start here.</p>
+        </div>
+      </div>
+      <div data-reveal data-reveal-delay="180" style="display:grid;grid-template-columns:96px 1fr;gap:28px;border-top:1px solid var(--color-divider);padding:24px 0;">
+        <div style="font-family:var(--font-heading);font-size:26px;line-height:1;color:var(--color-accent-700);">2020</div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px;align-items:baseline;">
+          <div style="font-family:var(--font-heading);font-size:22px;letter-spacing:.02em;">CemecoPlast</div>
+          <p style="margin:0;font-size:15px;line-height:1.6;color:rgba(20,28,24,.7);">Additives and application science — how the material behaves in a mason's hands, at scale.</p>
+        </div>
+      </div>
+      <div data-reveal data-reveal-delay="240" style="display:grid;grid-template-columns:96px 1fr;gap:28px;border-top:1px solid var(--color-divider);padding:24px 0;background:var(--color-accent-100);">
+        <div style="font-family:var(--font-heading);font-size:26px;line-height:1;color:var(--color-accent-700);padding-left:12px;">2024</div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px;align-items:baseline;padding-right:12px;">
+          <div style="font-family:var(--font-heading);font-size:22px;letter-spacing:.02em;">Navocem Infra Industries</div>
+          <p style="margin:0;font-size:15px;line-height:1.6;color:var(--color-accent-800);">Everything above, aimed at one target: clinker-free cement as a category. Navolve and Navosil ship.</p>
+        </div>
+      </div>
+      <div data-reveal data-reveal-delay="300" style="display:grid;grid-template-columns:96px 1fr;gap:28px;border-top:1px solid var(--color-divider);border-bottom:1px solid var(--color-divider);padding:24px 0;">
+        <div style="font-family:var(--font-heading);font-size:26px;line-height:1;color:var(--color-accent-700);">2025</div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px;align-items:baseline;">
+          <div style="font-family:var(--font-heading);font-size:22px;letter-spacing:.02em;">Navozzo Materials</div>
+          <p style="margin:0;font-size:15px;line-height:1.6;color:rgba(20,28,24,.7);">Patented conversion of industrial waste into high-performance SCMs — reducing reliance on OPC, fly ash and imported micro-silica.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="Why now" style="background:var(--color-accent-900);color:#eef6f1;padding:100px 0;">
+    <div style="max-width:1240px;margin:0 auto;padding:0 32px;">
+      <div data-reveal style="display:flex;align-items:center;gap:12px;margin-bottom:34px;">
+        <span style="width:34px;height:1px;background:rgba(238,246,241,.5);"></span>
+        <span style="font-family:var(--font-heading);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:rgba(238,246,241,.65);">09 — Why now, and not five years ago</span>
+      </div>
+      <h2 data-reveal style="font-family:var(--font-heading);font-weight:600;font-size:clamp(36px,4.2vw,62px);line-height:.94;letter-spacing:-.025em;text-transform:uppercase;margin:0 0 52px;max-width:22em;">The carbon in a bag of cement<br>just became a price</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,232px),1fr));gap:1px;background:rgba(238,246,241,.22);">
+        <div data-reveal data-reveal-delay="0" style="background:var(--color-accent-900);padding:28px 24px 28px 0;">
+          <div style="font-family:var(--font-heading);font-size:40px;line-height:1;color:var(--color-accent-400);margin-bottom:14px;">01</div>
+          <div style="font-family:var(--font-heading);font-size:22px;margin-bottom:10px;">Borders started charging</div>
+          <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(238,246,241,.72);">The EU's carbon border mechanism puts a tariff on embodied emissions in cement. Exporters now pay for clinker twice.</p>
+        </div>
+        <div data-reveal data-reveal-delay="70" style="background:var(--color-accent-900);padding:28px 24px;">
+          <div style="font-family:var(--font-heading);font-size:40px;line-height:1;color:var(--color-accent-400);margin-bottom:14px;">02</div>
+          <div style="font-family:var(--font-heading);font-size:22px;margin-bottom:10px;">India has a deadline</div>
+          <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(238,246,241,.72);">Net zero by 2070, with cement named as one of the hardest sectors — and India is the world's second-largest producer.</p>
+        </div>
+        <div data-reveal data-reveal-delay="140" style="background:var(--color-accent-900);padding:28px 24px;">
+          <div style="font-family:var(--font-heading);font-size:40px;line-height:1;color:var(--color-accent-400);margin-bottom:14px;">03</div>
+          <div style="font-family:var(--font-heading);font-size:22px;margin-bottom:10px;">The feedstock is stranded</div>
+          <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(238,246,241,.72);">Steel plants pay to dispose of slag. We are the offtake. Input cost is negative-adjacent, and it scales with steel, not with us.</p>
+        </div>
+        <div data-reveal data-reveal-delay="210" style="background:var(--color-accent-900);padding:28px 0 28px 24px;">
+          <div style="font-family:var(--font-heading);font-size:40px;line-height:1;color:var(--color-accent-400);margin-bottom:14px;">04</div>
+          <div style="font-family:var(--font-heading);font-size:22px;margin-bottom:10px;">Nobody has to be convinced</div>
+          <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(238,246,241,.72);">It is the same price, the same pour, the same strength. Adoption does not need idealism — only a spec sheet.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="Market and business model" style="max-width:1240px;margin:0 auto;padding:100px 32px;">
+    <div data-reveal style="display:flex;align-items:flex-end;justify-content:space-between;gap:40px;flex-wrap:wrap;margin-bottom:46px;">
+      <div>
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:18px;">
+          <span style="width:34px;height:1px;background:var(--color-accent);"></span>
+          <span style="font-family:var(--font-heading);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--color-accent-700);">11 — Market and business model</span>
+        </div>
+        <h2 style="font-family:var(--font-heading);font-weight:600;font-size:clamp(36px,4.2vw,58px);line-height:.94;letter-spacing:-.025em;text-transform:uppercase;margin:0;">We do not need<br>a new market.<br>We need a share<br>of the oldest one.</h2>
+      </div>
+      <p style="margin:0;max-width:25em;font-size:16px;line-height:1.6;color:rgba(20,28,24,.7);text-wrap:pretty;">India pours about 425 million tonnes of cement a year and is the world's second-largest producer. Nobody has to be persuaded to buy cement. They only have to be given a bag that costs the same.</p>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px;margin-bottom:22px;">
+      <div data-reveal data-reveal-delay="0" class="blueprint" style="padding:24px;">
+        <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family:var(--font-heading);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:rgba(20,28,24,.5);margin-bottom:14px;">TAM — Indian cement</div>
+        <div style="font-family:var(--font-heading);font-size:46px;line-height:1;letter-spacing:-.02em;">₹3.4<span style="font-size:20px;"> lakh cr</span></div>
+        <div style="height:8px;margin:18px 0 12px;background:var(--color-accent-200);"><div style="width:100%;height:100%;background:var(--color-accent-600);"></div></div>
+        <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(20,28,24,.68);">≈425 Mt of annual consumption. The whole board.</p>
+      </div>
+      <div data-reveal data-reveal-delay="80" class="blueprint" style="padding:24px;">
+        <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family:var(--font-heading);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:rgba(20,28,24,.5);margin-bottom:14px;">SAM — blended &amp; SCM demand</div>
+        <div style="font-family:var(--font-heading);font-size:46px;line-height:1;letter-spacing:-.02em;">₹68,000<span style="font-size:20px;"> cr</span></div>
+        <div style="height:8px;margin:18px 0 12px;background:var(--color-accent-200);"><div style="width:20%;height:100%;background:var(--color-accent-600);"></div></div>
+        <p style="margin:0;font-size:14px;line-height:1.6;color:rgba(20,28,24,.68);">Blended cements, GGBFS, fly-ash SCMs and micro-silica — the shelf we sell from today.</p>
+      </div>
+      <div data-reveal data-reveal-delay="160" class="blueprint" style="padding:24px;background:var(--color-accent-100);">
+        <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family:var(--font-heading);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:14px;">SOM — five-year reach</div>
+        <div style="font-family:var(--font-heading);font-size:46px;line-height:1;letter-spacing:-.02em;color:var(--color-accent-700);">₹1,900<span style="font-size:20px;"> cr</span></div>
+        <div style="height:8px;margin:18px 0 12px;background:#fff;"><div style="width:3%;height:100%;background:var(--color-accent-700);"></div></div>
+        <p style="margin:0;font-size:14px;line-height:1.6;color:var(--color-accent-800);">Rajasthan, Gujarat and the NCR belt — where the slag, the grinding units and the infrastructure spend already sit together.</p>
+      </div>
+    </div>
+
+    <div data-reveal data-reveal-from="scale" class="blueprint" style="background:var(--color-surface);">
+      <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+      <div style="padding:12px 18px;border-bottom:1px solid var(--color-divider);font-family:var(--font-heading);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:rgba(20,28,24,.45);">Fig. 08 — three ways the same plant earns</div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));">
+        <div style="padding:26px 24px;">
+          <div style="font-family:var(--font-heading);font-size:34px;line-height:1;color:var(--color-accent-600);margin-bottom:12px;">01</div>
+          <div style="font-family:var(--font-heading);font-size:23px;margin-bottom:10px;">Bagged product</div>
+          <p style="margin:0 0 12px;font-size:14px;line-height:1.6;color:rgba(20,28,24,.68);">Navolve and Navosil sold to contractors and dealers, priced against OPC. Volume business, familiar channel.</p>
+          <span class="tag tag-neutral">Live today</span>
+        </div>
+        <div style="padding:26px 24px;border-left:1px solid var(--color-divider);">
+          <div style="font-family:var(--font-heading);font-size:34px;line-height:1;color:var(--color-accent-600);margin-bottom:12px;">02</div>
+          <div style="font-family:var(--font-heading);font-size:23px;margin-bottom:10px;">B2B supply to majors</div>
+          <p style="margin:0 0 12px;font-size:14px;line-height:1.6;color:rgba(20,28,24,.68);">GGBFS+ and Ultrafine sold into cement and RMC plants as an SCM. They keep the brand and lower their clinker factor; the tonnage is ours.</p>
+          <span class="tag tag-accent">Highest leverage</span>
+        </div>
+        <div style="padding:26px 24px;border-left:1px solid var(--color-divider);">
+          <div style="font-family:var(--font-heading);font-size:34px;line-height:1;color:var(--color-accent-600);margin-bottom:12px;">03</div>
+          <div style="font-family:var(--font-heading);font-size:23px;margin-bottom:10px;">Technology licence + credits</div>
+          <p style="margin:0 0 12px;font-size:14px;line-height:1.6;color:rgba(20,28,24,.68);">Formulation licensed to a partner's existing grinding unit, with a share of the carbon instrument the switch generates.</p>
+          <span class="tag tag-outline">Next 24 months</span>
+        </div>
+      </div>
+    </div>
+    <p data-reveal style="font-size:12px;line-height:1.6;color:rgba(20,28,24,.45);margin:18px 0 0;max-width:62em;">Market sizes are our estimates built from public industry data on Indian cement consumption and SCM share; capacity, revenue and pipeline figures are in the data room and are not published here.</p>
+  </section>
+
+  <section data-screen-label="Team" style="background:var(--color-accent-900);color:#eef6f1;padding:100px 0;">
+    <div style="max-width:1240px;margin:0 auto;padding:0 32px;">
+      <div data-reveal style="display:flex;align-items:flex-end;justify-content:space-between;gap:40px;flex-wrap:wrap;margin-bottom:44px;">
+        <div>
+          <div style="display:flex;align-items:center;gap:12px;margin-bottom:18px;">
+            <span style="width:34px;height:1px;background:rgba(238,246,241,.5);"></span>
+            <span style="font-family:var(--font-heading);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:rgba(238,246,241,.65);">12 — Who is doing this</span>
+          </div>
+          <h2 style="font-family:var(--font-heading);font-weight:600;font-size:clamp(36px,4.2vw,58px);line-height:.94;letter-spacing:-.025em;text-transform:uppercase;margin:0;">Materials people,<br>not a climate startup</h2>
+        </div>
+        <p style="margin:0;max-width:25em;font-size:16px;line-height:1.6;color:rgba(238,246,241,.75);text-wrap:pretty;">The same group has been formulating, grinding, bagging and selling building materials since 2012 — through five companies before this one.</p>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:22px;">
+        <div data-reveal data-reveal-delay="0" class="blueprint" style="border-color:rgba(238,246,241,.28);padding:22px;display:flex;flex-direction:column;gap:12px;">
+          <i class="corner tl" style="color:rgba(238,246,241,.55);"></i><i class="corner tr" style="color:rgba(238,246,241,.55);"></i><i class="corner bl" style="color:rgba(238,246,241,.55);"></i><i class="corner br" style="color:rgba(238,246,241,.55);"></i>
+          <div style="color:var(--color-accent-400);"><svg viewBox="0 0 40 100" width="26" height="66" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><circle cx="20" cy="11" r="9"></circle><path d="M20 20 V58M20 30 L4 44M20 30 L36 44M20 58 L8 92M20 58 L32 92"></path></svg></div>
+          <div style="font-family:var(--font-heading);font-size:22px;line-height:1.15;">Founder &amp; managing director</div>
+          <div style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--color-accent-400);">Materials chemistry · 13 yrs</div>
+          <p style="margin:0;font-size:14px;line-height:1.55;color:rgba(238,246,241,.72);">Formulation lineage from Ecomaterials through Navoday Sciences. Owns the binder chemistry and the patent estate.</p>
+        </div>
+        <div data-reveal data-reveal-delay="80" class="blueprint" style="border-color:rgba(238,246,241,.28);padding:22px;display:flex;flex-direction:column;gap:12px;">
+          <i class="corner tl" style="color:rgba(238,246,241,.55);"></i><i class="corner tr" style="color:rgba(238,246,241,.55);"></i><i class="corner bl" style="color:rgba(238,246,241,.55);"></i><i class="corner br" style="color:rgba(238,246,241,.55);"></i>
+          <div style="color:var(--color-accent-400);"><svg viewBox="0 0 40 100" width="26" height="66" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><circle cx="20" cy="11" r="9"></circle><path d="M20 20 V58M20 30 L6 20M20 30 L36 44M20 58 L8 92M20 58 L32 92"></path></svg></div>
+          <div style="font-family:var(--font-heading);font-size:22px;line-height:1.15;">Plant &amp; process head</div>
+          <div style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--color-accent-400);">Grinding &amp; production</div>
+          <p style="margin:0;font-size:14px;line-height:1.55;color:rgba(238,246,241,.72);">Runs activation, grinding and packing. The person a cement major's technical team will want in the room.</p>
+        </div>
+        <div data-reveal data-reveal-delay="160" class="blueprint" style="border-color:rgba(238,246,241,.28);padding:22px;display:flex;flex-direction:column;gap:12px;">
+          <i class="corner tl" style="color:rgba(238,246,241,.55);"></i><i class="corner tr" style="color:rgba(238,246,241,.55);"></i><i class="corner bl" style="color:rgba(238,246,241,.55);"></i><i class="corner br" style="color:rgba(238,246,241,.55);"></i>
+          <div style="color:var(--color-accent-400);"><svg viewBox="0 0 40 100" width="26" height="66" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><circle cx="20" cy="11" r="9"></circle><path d="M20 20 V58M20 30 L4 44M20 30 L34 22M20 58 L8 92M20 58 L32 92"></path></svg></div>
+          <div style="font-family:var(--font-heading);font-size:22px;line-height:1.15;">Quality &amp; compliance</div>
+          <div style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--color-accent-400);">Testing · IS codes · LCA</div>
+          <p style="margin:0;font-size:14px;line-height:1.55;color:rgba(238,246,241,.72);">Strength curves, durability panels, third-party certification and the life-cycle assessment behind every number on this page.</p>
+        </div>
+        <div data-reveal data-reveal-delay="240" class="blueprint" style="border-color:rgba(238,246,241,.28);padding:22px;display:flex;flex-direction:column;gap:12px;">
+          <i class="corner tl" style="color:rgba(238,246,241,.55);"></i><i class="corner tr" style="color:rgba(238,246,241,.55);"></i><i class="corner bl" style="color:rgba(238,246,241,.55);"></i><i class="corner br" style="color:rgba(238,246,241,.55);"></i>
+          <div style="color:var(--color-accent-400);"><svg viewBox="0 0 40 100" width="26" height="66" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><circle cx="20" cy="11" r="9"></circle><path d="M20 20 V58M20 30 L4 20M20 30 L36 20M20 58 L8 92M20 58 L32 92"></path></svg></div>
+          <div style="font-family:var(--font-heading);font-size:22px;line-height:1.15;">Commercial &amp; supply</div>
+          <div style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--color-accent-400);">Slag offtake · dealers</div>
+          <p style="margin:0;font-size:14px;line-height:1.55;color:rgba(238,246,241,.72);">Feedstock agreements with steel producers on one side, dealer and RMC relationships on the other.</p>
+        </div>
+      </div>
+      <p data-reveal style="font-size:12px;line-height:1.6;color:rgba(238,246,241,.5);margin:22px 0 0;max-width:62em;">Roles shown as placeholders — send names, photographs and bios and I will drop them straight in.</p>
+    </div>
+  </section>
+
+  <section id="contact" data-screen-label="Close and contact" style="max-width:1240px;margin:0 auto;padding:104px 32px;">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:64px;align-items:start;">
+      <div>
+        <h2 data-reveal style="font-family:var(--font-heading);font-weight:600;font-size:clamp(38px,4.8vw,68px);line-height:.92;letter-spacing:-.03em;text-transform:uppercase;margin:0 0 26px;">Cement is the most<br>used substance on<br>Earth after water.<br><span style="color:var(--color-accent-600);">Nobody replaced it.</span><br>We did.</h2>
+        <p data-reveal data-reveal-delay="70" style="font-size:19px;line-height:1.6;color:rgba(20,28,24,.78);max-width:32em;margin:0 0 34px;text-wrap:pretty;">Not a carbon offset. Not a 10% blend. A cement with no clinker in it, in bags, on sites, today — and a thirteen-year materials programme behind the next four products.</p>
+        <div data-reveal data-reveal-delay="120" style="display:flex;align-items:flex-end;gap:22px;">
+          <div style="color:var(--color-accent-600);flex:none;">
+            <svg viewBox="0 0 40 100" width="46" height="115" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" style="overflow:visible;animation:nvcBob 3.4s ease-in-out infinite;">
+              <circle cx="20" cy="11" r="9"></circle>
+              <path d="M20 20 V58"></path>
+              <g style="transform-origin:20px 30px;animation:nvcWalk 2.8s ease-in-out infinite;"><path d="M20 30 L2 20"></path></g>
+              <g style="transform-origin:20px 30px;animation:nvcWalkB 2.8s ease-in-out infinite;"><path d="M20 30 L38 20"></path></g>
+              <path d="M20 58 L9 92M20 58 L31 92"></path>
+            </svg>
+          </div>
+          <p style="margin:0;font-size:15px;line-height:1.6;color:rgba(20,28,24,.6);max-width:22em;">Ask us anything a chemist would ask. The data room has the mix designs, the strength curves and the LCA.</p>
+        </div>
+      </div>
+
+      <div data-reveal data-reveal-from="right" class="blueprint" style="padding:32px;background:var(--color-surface);">
+        <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <div style="font-family:var(--font-heading);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:20px;">Request the investor data room</div>
+        <div style="display:flex;flex-direction:column;gap:16px;">
+          <div class="field"><label for="nvc-name">Name</label><input id="nvc-name" class="input" type="text" placeholder="Your name"></div>
+          <div class="field"><label for="nvc-org">Fund or organisation</label><input id="nvc-org" class="input" type="text" placeholder="Where you invest from"></div>
+          <div class="field"><label for="nvc-email">Email</label><input id="nvc-email" class="input" type="email" placeholder="you@fund.com"></div>
+          <div class="field"><label for="nvc-note">What do you want to see first?</label><textarea id="nvc-note" class="input" placeholder="LCA, mix designs, unit economics, plant plan…"></textarea></div>
+          <button class="btn btn-primary btn-block blueprint" style="font-size:15px;padding:13px;letter-spacing:.08em;text-transform:uppercase;">
+            <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+            Send request
+          </button>
+        </div>
+        <div style="margin-top:24px;padding-top:20px;border-top:1px solid var(--color-divider);font-size:14px;line-height:1.7;color:rgba(20,28,24,.65);">
+          101, First Floor, Shree Ji Chambers, Panchwati, Udaipur, Rajasthan 313001<br>
+          <a href="mailto:info@navocem.com">info@navocem.com</a> · +91 98291 68777
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div style="border-top:1px solid var(--color-divider);background:var(--color-surface);">
+    <div style="max-width:1240px;margin:0 auto;padding:34px 32px;display:flex;align-items:center;gap:28px;flex-wrap:wrap;">
+      <div style="font-family:var(--font-heading);font-size:20px;letter-spacing:.12em;text-transform:uppercase;">Navocem</div>
+      <div style="font-family:var(--font-heading);font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--color-accent-700);">Cementing a carbon-free future</div>
+      <div style="margin-left:auto;display:flex;gap:22px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;">
+        <a href="#problem">Problem</a><a href="#products">Products</a><a href="#math">Impact</a><a href="#contact">Contact</a>
+      </div>
+      <div style="font-size:12px;color:rgba(20,28,24,.45);width:100%;padding-top:8px;">Figures on this page: 4.1&nbsp;Gt global cement output and ~8% share of anthropogenic CO₂ are industry consensus; 80% CO₂ reduction and clinker-free formulation are Navocem's published product claims. Financial figures are held in the data room.</div>
+    </div>
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
